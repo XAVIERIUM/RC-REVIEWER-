@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CE Reviewer — RC Design (Gillesania)</title>
+  <meta name="description" content="Free Civil Engineering board reviewer: Reinforced Concrete Design (Gillesania, NSCP 2001) — formulas, tables, examples and a self-test exam mode.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Chapters">
+      <div class="brand">
+        <div class="brand-mark">CE</div>
+        <div class="brand-text">
+          <div class="brand-title">CE Reviewer</div>
+          <div class="brand-sub">RC Design · Gillesania</div>
+        </div>
+      </div>
+
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="Search topics, formulas…" autocomplete="off" aria-label="Search">
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Reading progress</span><span id="progressPct">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Chapter navigation"></nav>
+
+      <div class="sidebar-foot">
+        <button class="link-btn" id="homeBtn">Home</button>
+        <button class="link-btn" id="bmBtn">Bookmarks</button>
+        <button class="link-btn" id="examNavBtn">Practice exam</button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+        <div class="topbar-title" id="topbarTitle">Reinforced Concrete Design Reviewer</div>
+        <div class="topbar-actions">
+          <button class="btn" id="examBtn">Practice exam</button>
+          <button class="btn ghost" id="printBtn" title="Save current chapter as PDF">PDF</button>
+        </div>
+      </header>
+
+      <main class="content" id="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- Exam overlay -->
+  <div class="exam" id="exam" hidden aria-modal="true" role="dialog">
+    <div class="exam-inner" id="examInner"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
